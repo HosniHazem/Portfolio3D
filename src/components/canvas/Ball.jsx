@@ -51,7 +51,6 @@ const BallCanvas = ({ icon }) => {
     <Canvas
       frameloop="demand"
       dpr={[1, 2]}
-      gl={{ preserveDrawingBuffer: true }}
     >
       <Suspense fallback={<CanvasLoader />}>
         <OrbitControls enableZoom={false} />
@@ -63,4 +62,5 @@ const BallCanvas = ({ icon }) => {
   );
 };
 
+export { Ball };
 export default BallCanvas;
