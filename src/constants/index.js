@@ -51,11 +51,11 @@ export const navLinks = [
 
 const services = [
   {
-    title: "FrontEnd Developer",
+    title: "Full-Stack Developer",
     icon: web,
   },
   {
-    title: "Mobile Developer",
+    title: "Native macOS & Mobile",
     icon: mobile,
   },
   {
@@ -63,7 +63,7 @@ const services = [
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "AI & LLM Integration",
     icon: creator,
   },
 ];
@@ -131,6 +131,17 @@ const technologies = [
 
 const experiences = [
   {
+    title: "Vice President of B2B & B2C & Local President",
+    company_name: "AIESEC Tunisia",
+    icon: aiesec,
+    iconBg: "#383E56",
+    date: "2019 - 2023",
+    points: [
+      "Supervised over 15 members and led international impact projects across Tunisia and Costa Rica.",
+      "Managed partnerships and marketing campaigns that increased organizational reach by 35%.",
+    ],
+  },
+  {
     title: "Fullstack Developer Internship",
     company_name: "Timsoft",
     icon: timdesk,
@@ -160,49 +171,64 @@ const experiences = [
       " Adapted to remote workflows with strong communication.",
     ],
   },
-  {
-    title: "National Manager with AIESEC Costa Rica",
-    company_name: "AIESEC",
-    icon: aiesec,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
-    points: [
-      " Event and project planning.",
-      " Planning of internal communication and engagement with the team.",
-      " Execution of work (sales (application of Sales Funnel),CRM like Hubspot, market understanding and segmentation, mailing system,market segmentation, mailing system using extensions like Gmass, mailtrack...).",
-      " Knowledge transfer meetings.",
-      " Replanning meeting based on the feedback provided.",
-    ],
-  },
 
   {
-    title: "Full-stack Developer",
+    title: "Full-Stack Developer",
     company_name: "Smart Skills",
     icon: smartskills,
     iconBg: "#E6DEDD",
-    date: "Jun 2023 - Aug 2024",
+    date: "Aug 2022 - Jun 2024",
     points: [
-      " Built next-gen web apps with React.js, Python, PHP, and Laravel.",
-      " Enhanced security using JWT-based authentication.",
-      " Designed responsive interfaces for seamless user experiences.",
-      " Managed pre-production environments with VMware Workstation.",
-      " Optimized app performance through regular maintenance.",
-      " Streamlined code management with GitHub and reviews.",
+      "Developed full-stack web applications with React, Laravel, Node.js/Express and MongoDB.",
+      "Designed reusable REST API modules, JWT/OAuth authentication flows and role-based access control.",
+      "Built and deployed a React Native mobile prototype for automated security audit planning.",
+      "Created an automated vulnerability report generator with Nessus and OWASP ZAP, cutting manual reporting time by over 60%.",
+      "Managed continuous deployment pipelines and maintained virtualization infrastructure.",
     ],
   },
   {
-    title: "Full-stack Developer",
-    company_name: "Kiffcom Tunisie",
+    title: "Full-Stack Developer",
+    company_name: "Kiffcom Tunisia",
     icon: kiffcom,
     iconBg: "#E6DEDD",
-    date: "Jun 2024 - Present",
+    date: "Jun 2024 - Jan 2026",
     points: [
-      " Created responsive apps using React and Material-UI.",
-      " Integrated Flask APIs for robust client-server communication.",
-      " Optimized state management with Redux.",
-      " Containerized apps with Docker for smoother deployments.",
-      " Automated CI/CD pipelines in GitLab.",
-      " Developed Chrome extensions to expand app functionality.",
+      "Developed responsive web interfaces from Figma mockups with React and Material UI.",
+      "Implemented secure Flask APIs with multi-factor authentication and role-based access control.",
+      "Managed real-time communication over WebSockets, integrating Odoo, Nextcloud and Home Assistant.",
+      "Integrated single sign-on across internal apps (Odoo, Nextcloud, Home Assistant) for the Oki ecosystem.",
+      "Set up GitLab CI/CD pipelines and Docker containerization for microservice-based components.",
+      "Developed a Chrome extension (popup and sidebar) version of the Oki project.",
+    ],
+  },
+  {
+    title: "Software Engineer (B2B Contractor)",
+    company_name: "Storyteller",
+    icon: web,
+    iconBg: "#383E56",
+    date: "Feb 2026 - Present",
+    points: [
+      "Developed React/Next.js/TypeScript features and C#/.NET APIs for the Storypilot product: analytics dashboards, campaign management, report sharing and role-based access.",
+      "Built a tenant-scoped API and MCP tool aggregating LLM usage per model configuration: tokens, costs, failure rates and failover attempts.",
+      "Developed native Swift screen recording and screenshot features for the StoryMeet macOS app, with resilient uploads and local transcription.",
+      "Optimized PostgreSQL delivery-metadata parsing, cutting projection latency by 59.3% in a production-sized benchmark.",
+      "Implemented organization-hierarchy imports and scoped authorization for the StoryOS platform.",
+      "Hardened macOS release validation (signing, notarization, Sparkle updates) and contributed to Azure and Cloudflare release workflows.",
+    ],
+  },
+  {
+    title: "Full-Stack Developer (Freelance Contract)",
+    company_name: "Overlord Media / ITfacto group",
+    icon: backend,
+    iconBg: "#383E56",
+    date: "Apr 2026 - Present",
+    points: [
+      "Sole developer of Tour de Contrôle, the group's internal paid-ads cockpit (Meta, Google Ads, LinkedIn), built with Next.js 16, PostgreSQL 17 and Entra ID SSO.",
+      "Built Meta, Google Ads and LinkedIn Ads API connectors behind a platform-agnostic contract, with a sync engine and guarded campaign actions.",
+      "Built an LLM extraction pipeline for company statutes (Claude) and an in-house templating and PDF engine for the Annonces Legales platform.",
+      "Built the Firebase Cloud Messaging backend for the Le Revenu iOS/Android apps in Strapi, covered by 177 tests.",
+      "Engineered gated B2B lead-generation campaigns for the group's media brands on WordPress and Astro + Strapi.",
+      "Ran production operations on legacy PHP 8 systems for Le Monde Informatique, including outage recovery and SEO fixes.",
     ],
   },
 ];
@@ -285,13 +311,17 @@ const projects = [
     source_code_link: "https://github.com/HosniHazem/Bank_Modern_Project",
   },
   {
-    name: "Job finder mobile",
+    name: "Job Finder Mobile App",
     description:
-      "The Job Finder mobile app helps job seekers search and apply for job opportunities on-the-go.",
+      "A job search mobile app with dynamic filtering and external API integration.",
     tags: [
       {
         name: "react native",
         color: "blue-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "green-text-gradient",
       },
     ],
     image: nativee,

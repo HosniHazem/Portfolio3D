@@ -55,13 +55,16 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I'm a skilled Web and Mobile developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like Angular, ReactJs, Python,
-        SpringBoot, Laravel, and Nodejs, and Three.js.For mobile i have
-        experience with Flutter, React Native and Android. I'm a quick learner
-        and collaborate closely with clients to create efficient, scalable, and
-        user-friendly solutions that solve real-world problems. Let's work
-        together to bring your ideas to life!
+        I'm a full-stack software engineer with 4+ years of experience
+        delivering web, backend and native applications, often as the sole
+        developer on a project. I build with Next.js, React, TypeScript, Strapi
+        and C#/.NET, native macOS features in Swift, and integrations with the
+        Meta, Google Ads and LinkedIn marketing APIs and LLM pipelines. I work
+        across modern TypeScript monorepos and legacy PHP/WordPress production
+        systems, covering PostgreSQL design and performance, security
+        hardening, release engineering and production incident response.
+        Engineering graduate (TEK-UP, 2026), working in French, English and
+        Arabic.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">

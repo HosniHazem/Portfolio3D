@@ -48,7 +48,7 @@ const Navbar = () => {
           <img src={H} alt='logo' className='w-9 h-9 object-contain' />
           <p className='text-white text-[18px] font-bold cursor-pointer flex '>
             Hazem &nbsp;
-            <span className='sm:block hidden'> | Web Developer</span>
+            <span className='sm:block hidden'> | Full-Stack Engineer</span>
           </p>
         </Link>
 

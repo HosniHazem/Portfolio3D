@@ -45,7 +45,7 @@ const Feedbacks = () => {
         className={`bg-tertiary rounded-2xl ${styles.padding} min-h-[300px]`}
       >
         <motion.div variants={textVariant()}>
-          <p className={styles.sectionSubText}>Mu Best 3:</p>
+          <p className={styles.sectionSubText}>My Best 3:</p>
           <h2 className={styles.sectionHeadText}>Life Quotes</h2>
         </motion.div>
       </div>
