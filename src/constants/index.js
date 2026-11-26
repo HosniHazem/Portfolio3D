@@ -5,17 +5,13 @@ import {
   web,
   javascript,
   typescript,
-  symfony,
   springboot,
   reactjs,
   redux,
   tailwind,
   nodejs,
   mongodb,
-  git,
   figma,
-  threejs,
-  flutter,
   laravel,
   nextjs,
   angular,
@@ -26,6 +22,10 @@ import {
   bank,
   nativee,
   restaur,
+  csharp,
+  swift,
+  postgresql,
+  docker,
 } from "../assets";
 
 import timdesk from "../assets/company/timdesk.png";
@@ -34,6 +34,7 @@ import aiesec from "../assets/company/aiesec.png";
 import asyncgroup from "../assets/company/asyncgroup.jfif";
 import smartskills from "../assets/company/smartskills.png";
 import kiffcom from "../assets/company/kiffcom.webp";
+import overlord from "../assets/company/overlord.png";
 export const navLinks = [
   {
     id: "about",
@@ -78,6 +79,14 @@ const technologies = [
     icon: javascript,
   },
   {
+    name: "C#",
+    icon: csharp,
+  },
+  {
+    name: "Swift",
+    icon: swift,
+  },
+  {
     name: "Node JS",
     icon: nodejs,
   },
@@ -94,10 +103,13 @@ const technologies = [
     icon: native,
   },
   {
-    name: "Three JS",
-    icon: threejs,
+    name: "PostgreSQL",
+    icon: postgresql,
   },
-
+  {
+    name: "Docker",
+    icon: docker,
+  },
   {
     name: "angular",
     icon: angular,
@@ -108,24 +120,12 @@ const technologies = [
   },
 
   {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "symfony",
-    icon: symfony,
-  },
-  {
     name: "laravel",
     icon: laravel,
   },
   {
     name: "springboot",
     icon: springboot,
-  },
-  {
-    name: "flutter",
-    icon: flutter,
   },
 ];
 
@@ -219,8 +219,8 @@ const experiences = [
   {
     title: "Full-Stack Developer (Freelance Contract)",
     company_name: "Overlord Media / ITfacto group",
-    icon: backend,
-    iconBg: "#383E56",
+    icon: overlord,
+    iconBg: "#E6DEDD",
     date: "Apr 2026 - Present",
     points: [
       "Sole developer of Tour de Contrôle, the group's internal paid-ads cockpit (Meta, Google Ads, LinkedIn), built with Next.js 16, PostgreSQL 17 and Entra ID SSO.",

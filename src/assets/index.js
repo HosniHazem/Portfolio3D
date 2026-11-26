@@ -26,6 +26,10 @@ import native from "./tech/native.svg";
 import laravel from "./tech/laravel.png";
 import springboot from "./tech/springboot.png";
 import symfony from "./tech/symfony.png";
+import csharp from "./tech/csharp.png";
+import swift from "./tech/swift.png";
+import postgresql from "./tech/postgresql.png";
+import docker from "./tech/docker.png";
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -39,6 +43,10 @@ import bank from "./bank.png";
 
 export {
   symfony,
+  csharp,
+  swift,
+  postgresql,
+  docker,
   springboot,
   ecommerce,
   timdesks,
