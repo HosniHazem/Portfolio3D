@@ -22,6 +22,10 @@ import {
   bank,
   nativee,
   restaur,
+  threejs,
+  git,
+  symfony,
+  flutter,
   csharp,
   swift,
   postgresql,
@@ -126,6 +130,22 @@ const technologies = [
   {
     name: "springboot",
     icon: springboot,
+  },
+  {
+    name: "Three JS",
+    icon: threejs,
+  },
+  {
+    name: "git",
+    icon: git,
+  },
+  {
+    name: "symfony",
+    icon: symfony,
+  },
+  {
+    name: "flutter",
+    icon: flutter,
   },
 ];
 
